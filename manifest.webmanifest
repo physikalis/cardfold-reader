@@ -1,0 +1,30 @@
+{
+ "name": "Cardfold Leser",
+ "short_name": "Cardfold",
+ "description": "Cardfold-Tresore (.kdbx) im Browser ansehen – nur lesen.",
+ "lang": "de",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f4fbfa",
+ "theme_color": "#006a6a",
+ "icons": [
+  {
+   "src": "Cardfold%20Symbol%20192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "Cardfold%20Symbol%20512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "Cardfold%20Symbol%20maskierbar%20512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
