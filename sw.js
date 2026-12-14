@@ -1,10 +1,10 @@
-// Cardfold Leser – Offline-Speicher für die Server-Fassung. bauen.py setzt VERSION und DATEIEN ein.
+// Cardfold Reader – Offline-Speicher für die Server-Fassung. bauen.py setzt VERSION und DATEIEN ein.
 // WICHTIG: Das ist kein Sicherheitsmechanismus. Der Browser holt diese Datei selbst vom Server und ersetzt sie,
 // sobald sie sich ändert; wer den Server beherrscht, tauscht sie mit aus. Die Prüfsummen unten fangen nur
 // halb hochgeladene oder beschädigte Dateien ab.
 "use strict";
-const VERSION = "8d2487a2549fd8c0";
-const DATEIEN = [["index.html", "sha256-u2C2uTQv2a6JVqvrcCW0SJt4K5zao+QFnmrWitczMJA="], ["manifest.webmanifest", "sha256-YBXyRb6HfVD6CAkMR1j8Lp+Vljpi48NJQTK9FVQjjxI="], ["Cardfold%20Symbol%20192.png", "sha256-VRqbNtmDniNgJs6Sfi397IT6A0fzM38FG2K59widhwg="], ["Cardfold%20Symbol%20512.png", "sha256-W6whstFkLtIpKfJ/rrCXfqEFFeQ9lMHXbqMeaCI2fSM="], ["Cardfold%20Symbol%20maskierbar%20512.png", "sha256-Xr7soYk75Q7rvcpE4K/UVSI4fAQoO2pqQx2NerU1Xl0="], ["Cardfold%20Symbol%20Apple%20180.png", "sha256-nEymPsZk4F5aaNTS9o92F7APWNyRykqPuzJWh2QN3tM="]];   // [Pfad, SRI-Prüfsumme]
+const VERSION = "3abc578b730bfc2b";
+const DATEIEN = [["index.html", "sha256-ClonyOlpCzX5tZZU9enpmCAqIYkMAL5qYPS18zWKB6Y="], ["manifest.webmanifest", "sha256-YBXyRb6HfVD6CAkMR1j8Lp+Vljpi48NJQTK9FVQjjxI="], ["Cardfold%20Symbol%20192.png", "sha256-VRqbNtmDniNgJs6Sfi397IT6A0fzM38FG2K59widhwg="], ["Cardfold%20Symbol%20512.png", "sha256-W6whstFkLtIpKfJ/rrCXfqEFFeQ9lMHXbqMeaCI2fSM="], ["Cardfold%20Symbol%20maskierbar%20512.png", "sha256-Xr7soYk75Q7rvcpE4K/UVSI4fAQoO2pqQx2NerU1Xl0="], ["Cardfold%20Symbol%20Apple%20180.png", "sha256-nEymPsZk4F5aaNTS9o92F7APWNyRykqPuzJWh2QN3tM="]];   // [Pfad, SRI-Prüfsumme]
 const PREFIX = "cardfold-leser-";
 const CACHE = PREFIX + VERSION;
 

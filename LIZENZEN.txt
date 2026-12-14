@@ -1,7 +1,7 @@
-Cardfold Leser – Lizenzen
+Cardfold Reader – Lizenzen
 =========================
 
-Cardfold Leser: GPL-3.0-or-later (Physikalis, github@physikalis.de)
+Cardfold Reader: GPL-3.0-or-later (Physikalis, github@physikalis.de)
 
 Schriften (in der HTML-Datei eingebettet):
   Manrope – Copyright 2019 The Manrope Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org)
