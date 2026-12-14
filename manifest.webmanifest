@@ -1,8 +1,8 @@
 {
- "name": "Cardfold Leser",
+ "name": "Cardfold Reader",
  "short_name": "Cardfold",
- "description": "Cardfold-Tresore (.kdbx) im Browser ansehen – nur lesen.",
- "lang": "de",
+ "description": "View KeePass vaults (.kdbx) in the browser – read only.",
+ "lang": "en",
  "id": "./",
  "start_url": "./",
  "scope": "./",
