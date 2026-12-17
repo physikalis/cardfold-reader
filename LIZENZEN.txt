@@ -6,6 +6,7 @@ Cardfold Reader: GPL-3.0-or-later (Physikalis, github@physikalis.de)
 Schriften (in der HTML-Datei eingebettet):
   Manrope – Copyright 2019 The Manrope Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org)
   Kredit – Ray Larabie, CC0 1.0 (gemeinfrei)
+  DejaVu Sans Mono – Bitstream Vera Fonts License, DejaVu-Änderungen gemeinfrei
   Material Icons (Auszug) – Google, Apache License 2.0
 
 Rust-Bibliotheken (Name Version – Lizenz):
@@ -61,6 +62,7 @@ Rust-Bibliotheken (Name Version – Lizenz):
   num-traits v0.2.19 – MIT OR Apache-2.0
   pin-project-lite v0.2.19 – Apache-2.0 OR MIT
   proc-macro2 v1.0.107 – MIT OR Apache-2.0
+  qrcode v0.14.1 – MIT OR Apache-2.0
   quick-xml v0.42.0 – MIT
   quote v1.0.47 – MIT OR Apache-2.0
   rust-argon2 v3.0.0 – MIT/Apache-2.0
