@@ -92,4 +92,668 @@ Rust-Bibliotheken (Name Version – Lizenz):
   zeroize_derive v1.5.0 (proc-macro) – Apache-2.0 OR MIT
   zmij v1.0.23 – MIT
 
-Marken-Logos von Banken und Kartennetzen sind in dieser Fassung nicht enthalten.
+Logos und Wappen
+----------------
+In dieser Datei sind nur Logos und Wappen mit freiem Urheberrecht eingebettet (gemeinfrei, CC0, CC BY oder
+CC BY-SA), jeweils aus Wikimedia Commons. Bearbeitete Fassungen (umgefärbt, zugeschnitten, als Prägung
+umgezeichnet) stehen unter derselben Lizenz wie die Vorlage.
+Die Logos sind Marken der jeweiligen Inhaber. Sie dienen nur dazu, die eigene Karte des Nutzers zu
+kennzeichnen; eine Verbindung zu den Inhabern oder deren Zustimmung besteht nicht. Staatswappen sind
+Hoheitszeichen; sie zeigen nur, zu welchem Staat ein eigenes Dokument gehört, und sind kein amtliches Zeichen.
+
+  aeroplan.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Aeroplan_2020_Logo.svg
+    Urheber: Aeroplan and Air Canada
+    Lizenz: Public domain
+  airline-5t.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Logo_Canadian_North_Airlines_(2021).svg
+    Urheber: Canadian North Airlines
+    Lizenz: Public domain
+  airline-6e.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:IndiGo_Airlines_logo.svg
+    Urheber: IndiGo
+    Lizenz: Public domain
+  airline-7c.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Jeju_Air_Logo.svg
+    Urheber: Jeju Air, Vectorization: Jeromi Mikhael
+    Lizenz: Public domain
+  airline-9v.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Avior_Airlines_2017.svg
+    Urheber: Avior Airlines
+    Lizenz: Public domain
+  airline-9x.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Southern_Airways_Express_logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  airline-a3.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Aegean_Airlines_Logo_2020.svg
+    Urheber: Aegean Airlines
+    Lizenz: Public domain
+  airline-ac.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Air_Canada_logo.svg
+    Urheber: Air Canada
+    Lizenz: Public domain
+  airline-ad.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Logo_da_Azul_Linhas_A%C3%A9reas_Brasileiras.svg
+    Urheber: Azul Linhas Aéreas Brasileiras
+    Lizenz: Public domain
+  airline-ah.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Air_Alg%C3%A9rie_logo.svg
+    Urheber: Air Algérie
+    Lizenz: Public domain
+  airline-ai.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Air_India_logo_(2007%E2%80%932023).svg
+    Urheber: Air India
+    Lizenz: Public domain
+  airline-ak.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:AirAsia_New_Logo.svg
+    Urheber: AirAsia
+    Lizenz: Public domain
+  airline-as.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Alaska_Airlines_logo.svg
+    Urheber: Alaska Airlines
+    Lizenz: Public domain
+  airline-at.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Logo_Royal_Air_Maroc.svg
+    Urheber: Royal Air Maroc
+    Lizenz: Public domain
+  airline-ay.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Finnair_Logo.svg
+    Urheber: Finnair, Mikael Kivelä
+    Lizenz: Public domain
+  airline-az.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:ITA_Airways_inspired_by_Alitalia_Logo.svg
+    Urheber: ITA Airways/Alitalia
+    Lizenz: Public domain
+  airline-b6.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Logo.svg
+    Urheber: JetBlue Airways
+    Lizenz: Public domain
+  airline-ba.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:BRITISH_AIRWAYS_logo.svg
+    Urheber: British Airways Plc.
+    Lizenz: Public domain
+  airline-bi.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Royal_Brunei_Airlines_logo.svg
+    Urheber: Royal Brunei Airlines Sdn Bhd
+    Lizenz: Public domain
+  airline-bt.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:AirBaltic_Logo.svg
+    Urheber: airBaltic
+    Lizenz: Public domain
+  airline-bw.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Caribbean_Airlines_logo.png
+    Urheber: Caribbean Airlines
+    Lizenz: Public domain
+    Bearbeitung: bearbeitet (bereinigt bzw. angepasst)
+  airline-dy.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Norwegian_Logo_2024.svg
+    Urheber: Norwegian Air Shuttle ASA
+    Lizenz: Public domain
+  airline-ei.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Aer_Lingus_2022_logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  airline-ek.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Emirates_logo.svg
+    Urheber: Emirates
+    Lizenz: Public domain
+  airline-et.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Ethiopian_Airlines_Logo.svg
+    Urheber: Ethiopian Airlines
+    Lizenz: Public domain
+  airline-ew.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Eurowings_Logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  airline-ey.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Etihad-airways-logo.svg
+    Urheber: Moheen Reeyad
+    Lizenz: Public domain
+  airline-fb.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Bulgaria_Air_logo.svg
+    Urheber: Bulgaria Air
+    Lizenz: Public domain
+  airline-fi.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Icelandairlogo.svg
+    Urheber: Icelandair
+    Lizenz: Public domain
+  airline-g3.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Gol_Linhas_A%C3%A9reas_Inteligentes_logo_(2015,_without_the_slogan).svg
+    Urheber: Gol Linhas Aéreas Inteligentes
+    Lizenz: Public domain
+  airline-g4.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Allegiant_Air_logo.svg
+    Urheber: Allegiant Air
+    Lizenz: Public domain
+  airline-g9.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Air_Arabia_logo_2018.svg
+    Urheber: Air Arabia PJSC
+    Lizenz: Public domain
+  airline-i2.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Iberia_Express_-_Logo.svg
+    Urheber: Iberia Express
+    Lizenz: Public domain
+  airline-ib.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Logotipo_de_Iberia.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  airline-jl.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Japan_Airlines_Wordmark_(2011).svg
+    Urheber: Copyright©Japan Airlines. All rights reserved.
+    Lizenz: Public domain
+  airline-la.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Latam-logo_-v_(Indigo).svg
+    Urheber: Sao Paolo, Santiago and Madrid offices of Interbrand [1] vector file: Mliu92
+    Lizenz: Public domain
+  airline-lh.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg
+    Urheber: Lufthansa Group
+    Lizenz: Public domain
+  airline-nh.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Logo.svg
+    Urheber: All Nippon Airways Co., Ltd.
+    Lizenz: Public domain
+  airline-pa.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Airblue_Logo.svg
+    Urheber: Airblue
+    Lizenz: Public domain
+  airline-pc.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Pegasus_Airlines_logo.svg
+    Urheber: Pegasus Airlines
+    Lizenz: Public domain
+  airline-pr.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Philippine_Airlines_logo.svg
+    Urheber: Philippine Airlines, Inc.
+    Lizenz: Public domain
+  airline-ql.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Laser_(airline)_logo.svg
+    Urheber: Laser (airline)
+    Lizenz: Public domain
+  airline-qp.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Akasa_Air_logo.svg
+    Urheber: Akasa Air
+    Lizenz: Public domain
+  airline-qr.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Qatar_Airways_logo.svg
+    Urheber: Qatar Airways
+    Lizenz: Public domain
+  airline-rx.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Riyadh_Air_Logo.svg
+    Urheber: Cergun62
+    Lizenz: Public domain
+  airline-s7.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:S7_new_logo.svg
+    Urheber: www.S7.ru
+    Lizenz: Public domain
+  airline-sn.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Brussels_airlines_logo_2021.svg
+    Urheber: Brussels Airlines
+    Lizenz: Public domain
+  airline-ss.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Corsair_2020_logo.svg
+    Urheber: Corsair
+    Lizenz: Public domain
+  airline-tk.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Turkish_Airlines_logo_2019_compact.svg
+    Urheber: Turkish Airlines
+    Lizenz: Public domain
+  airline-tp.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:TAP-Portugal-Logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  airline-u6.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Logo_of_the_Ural_Airlines.svg
+    Urheber: Ural Airlines
+    Lizenz: Public domain
+  airline-ut.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Utair_logo.svg
+    Urheber: Utair
+    Lizenz: Public domain
+  airline-vf.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:AJet_logo.svg
+    Urheber: AJet
+    Lizenz: Public domain
+  airline-vy.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Logo_Vueling.svg
+    Urheber: Vueling Airlines SA
+    Lizenz: Public domain
+  airline-wn.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Southwest_Airlines_logo_2014.svg
+    Urheber: Lippincott Studio, NY
+    Lizenz: Public domain
+  airline-xy.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Flynas_Logo.svg
+    Urheber: flynas
+    Lizenz: Public domain
+  airline-zg.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:ZIPAIR_logo.svg
+    Urheber: ZIPAIR
+    Lizenz: Public domain
+  allianz-oneworld.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Oneworld_logo.svg
+    Urheber: http://www.oneworld.com/
+    Lizenz: Public domain
+  amazon.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Amazon_2024.svg
+    Urheber: Amazon.com, Inc., Koto, and NaN (typeface creator)
+    Lizenz: Public domain
+  amex.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:American_Express_logo_(2018).svg
+    Urheber: Pentagram Studio
+    Lizenz: Public domain
+  c24.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:C24_Bank_Logo.svg
+    Urheber: C24 Bank GmbH
+    Lizenz: Public domain
+  commerzbank.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Commerzbank_(2009).svg
+    Urheber: Lucas de Groot; MetaDesign, Berlin / Commerzbank AG
+    Lizenz: Public domain
+  deutsche-bank neu.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Deutsche_Bank_logo.svg
+    Urheber: Deutsche Bank AG, entworfen von Anton Stankowski 1973/74
+    Lizenz: Public domain
+    Bearbeitung: Variante von deutsche-bank.svg (gleiche Pfade, umgefärbt bzw. zugeschnitten)
+  deutsche-bank.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Deutsche_Bank_logo.svg
+    Urheber: Deutsche Bank AG, entworfen von Anton Stankowski 1973/74
+    Lizenz: Public domain
+  diners.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Diners_Club_Logo3.svg
+    Urheber: Discover Financial
+    Lizenz: Public domain
+  discover.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Discover_Card_logo.svg
+    Urheber: Discover Financial Services
+    Lizenz: Public domain
+  dkb kurz.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Deutsche_Kreditbank_AG_Logo_2016.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+    Bearbeitung: Variante von dkb.svg (gleiche Pfade, umgefärbt bzw. zugeschnitten)
+  dkb.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Deutsche_Kreditbank_AG_Logo_2016.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  easybank neu.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Easybank_logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+    Bearbeitung: Variante von easybank.svg (gleiche Pfade, umgefärbt bzw. zugeschnitten)
+  easybank.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Easybank_logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  enrich.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:MalaysiaAirlinesLogo_Enrich.png
+    Urheber: Malaysia Airlines
+    Lizenz: Public domain
+    Bearbeitung: bearbeitet (bereinigt bzw. angepasst)
+  girocard.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Girocard_logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  hvb.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:HypoVereinsbank_logo.svg
+    Urheber: UniCredit Bank AG
+    Lizenz: Public domain
+  interbank access.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Interbank_logo.svg
+    Urheber: Interbank
+    Lizenz: Public domain
+    Bearbeitung: Variante von interbank.svg (gleiche Pfade, umgefärbt bzw. zugeschnitten)
+  interbank isotipo.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Interbank_logo.svg
+    Urheber: Interbank
+    Lizenz: Public domain
+    Bearbeitung: Variante von interbank.svg (gleiche Pfade, umgefärbt bzw. zugeschnitten)
+  interbank.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Interbank_logo.svg
+    Urheber: Interbank
+    Lizenz: Public domain
+  maestro.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Maestro_2016.svg
+    Urheber: MasterCard Inc. and Pentagram Design
+    Lizenz: Public domain
+  mastercard.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Mastercard_2019_logo.svg
+    Urheber: Mastercard Incorporated
+    Lizenz: Public domain
+  miles-more neu.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Miles_%26_More_Lufthansa_Logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+    Bearbeitung: Variante von miles-more.svg (gleiche Pfade, umgefärbt bzw. zugeschnitten)
+  miles-more.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Miles_%26_More_Lufthansa_Logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+    Bearbeitung: bearbeitet (bereinigt bzw. angepasst)
+  n26.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:N26_logo.svg
+    Urheber: N26
+    Lizenz: Public domain
+  postbank neu.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Postbank-Logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+    Bearbeitung: Variante von postbank.svg (gleiche Pfade, umgefärbt bzw. zugeschnitten)
+  postbank.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Postbank-Logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  revolut.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Revolut_logo.svg
+    Urheber: Revolut Ltd
+    Lizenz: Public domain
+  santander-consumer-pe.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Santander_Consumer_Bank_M%C3%B6nchengladbach_logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+    Bearbeitung: bearbeitet (bereinigt bzw. angepasst)
+  scotiabank-pe.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Scotiabank_logo.svg
+    Urheber: Scotiabank
+    Lizenz: Public domain
+  sparkasse.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Sparkasse.svg
+    Urheber: Otl Aicher for Deutscher Sparkassen- und Giroverband
+    Lizenz: Public domain
+  targobank weiss.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Targobank_logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+    Bearbeitung: Variante von targobank.svg (gleiche Pfade, umgefärbt bzw. zugeschnitten)
+  targobank.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Targobank_logo.svg
+    Urheber: Unknown author
+    Lizenz: Public domain
+  unionpay.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:UnionPay_logo.svg
+    Urheber: UnionPay
+    Lizenz: Public domain
+  visa.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Visa_Inc._logo_(2021%E2%80%93present).svg
+    Urheber: Visa Inc., Nikon1803, Gameposo, and Tokyoship
+    Lizenz: Public domain
+  vpay.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Vpay_logo_2021.svg
+    Urheber: Visa Inc.
+    Lizenz: Public domain
+  vr.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:BVR_logo_neu.svg
+    Urheber: BVR e. V.
+    Lizenz: Public domain
+  wappen ARG.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Argentina.svg
+    Urheber: Dexxter, based on the official National Symbol and on the before work by Tonyjeff. The sun was extracted from File:Sol de Mayo-Bandera de Argentina.svg, created by the user Barcex.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen AUS.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Commonwealth_of_Australia.svg
+    Urheber: Sodacan
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen AUT.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Austria.svg
+    Urheber: David Liuzzo (Originalbeschreibung: „Bundesadler der Republik Österreich, Staatswappen in der heraldischen Ausgestaltung.“ / Original Description: “Coat of arms of Austria, depicting the more heraldic version of the black eagle.”)
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen BEL.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Great_coat_of_arms_of_Belgium.svg
+    Urheber: Sodacan, with some elements by Katepanomegas
+    Lizenz: CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen BGR.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Bulgaria.svg
+    Urheber: Пакко
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen BOL.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Escudo_de_Bolivia.svg
+    Urheber: See File history, below, for details.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen BRA.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Brazil.svg
+    Urheber: Portal of the Brazilian Government
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen CAN.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Royal_Coat_of_arms_of_Canada.svg
+    Urheber: Sodacan
+    Lizenz: CC BY-SA 4.0 – https://creativecommons.org/licenses/by-sa/4.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen CHE.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Switzerland.svg
+    Urheber: Redo by User:-xfi- Credits: E Pluribus Anthony Reisio Wiki-vr Zscout370
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen CHL.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Chile_(c).svg
+    Urheber: This file was derived from: Coat of arms of Chile.svg:
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen COL.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Colombia.svg
+    Urheber: See File history below for details.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen CRI.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Costa_Rica.svg
+    Urheber: original from xrmap flag collection 2.9, HansenBCN
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen CUB.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cuba.svg
+    Urheber: Miguel Teurbe Tolón
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen CYP.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cyprus_(2006).svg
+    Urheber: Borb, modified by User:Di (they-them)
+    Lizenz: CC BY-SA 4.0 – https://creativecommons.org/licenses/by-sa/4.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen CZE.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Czech_Republic.svg
+    Urheber: Law 3/1993 (state book of laws)
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen DNK.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:National_coat_of_arms_of_Denmark.svg
+    Urheber: Galico, Ssolbergj, Great Brightstar u. a. (siehe Versionsgeschichte auf Commons)
+    Lizenz: CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen DOM.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Dominican_Republic.svg
+    Urheber: See File history below for details.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen ECU.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Ecuador.svg
+    Urheber: Ysangkok and others
+    Lizenz: CC0 – http://creativecommons.org/publicdomain/zero/1.0/deed.en
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen ESP.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Escudo_de_Espa%C3%B1a_(variant).svg
+    Urheber: Adaptación en formato SVG del modelo en PNG File:Escudo de España.png, según colores establecidos en el Real Decreto 2267/1982 y especificaciones del Manual de Imagen Institucional de la Administración General del Estado.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen EST.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Estonia.svg
+    Urheber: Riigikantselei
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen FIN.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Finland.svg
+    Urheber: Own work, based on image from The Finnish Heritage Agency. Colours are Pantone 186 C for red and 123 C for yellow as defined in the Finnish flag law
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen FRA.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Arms_of_the_French_Republic.svg
+    Urheber: Hans-Ulrich Herzog
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen GBR.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_United_Kingdom_(2022,_variant_2).svg
+    Urheber: Colohisto, Lwlvlad931, Tipinen, Dgp4004 u. a. (siehe Versionsgeschichte auf Commons)
+    Lizenz: CC BY-SA 4.0 – https://creativecommons.org/licenses/by-sa/4.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen GRC.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Greece.svg
+    Urheber: File:Coat of Arms of Greece (Ministries).svg: Tonyjeff, based on national symbol / derivative work: Philly boy92
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen GTM.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Guatemala.svg
+    Urheber: User:K21edgo
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen HND.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Honduras.svg
+    Urheber: Kes47
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen HRV.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Croatia.svg
+    Urheber: Own work based on: GrbRH-prijedlog-zakona.png and Hrvatski sabor - Grafički standardi grba RH (Croatian). sabor.hr. Archived from the original on 2011-11-06. Retrieved on 2025-10-19. and Hughes 500D (369D) - Croatia - Air Force. airliners.net. Retrieved on 2025-10-19.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen HTI.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Haiti.svg
+    Urheber: Lokal_Profil and Myriam Thyes
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen HUN.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Hungary.svg
+    Urheber: Own work using: Flags of the World - Hungary - Coat of Arms, The Holy Crown of Hungary, National and historical symbols of Hungary - Arms of the country and Magyar Nemzeti Lap - Magyarország ma használatos címere.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen IRL.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Ireland.svg
+    Urheber: Setanta Saki
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen ISL.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Iceland.svg
+    Urheber: Rkt2312
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen ITA.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Emblem_of_Italy.svg
+    Urheber: F l a n k e r from the original paint of Paolo Paschetto
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen LIE.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Staatswappen-Liechtensteins.svg
+    Urheber: SVG Added Ramos
+    Lizenz: CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen LTU.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Lithuania.svg
+    Urheber: Government of Lithuania
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen LUX.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Greater_coat_of_arms_of_the_grand-duchy_of_Luxembourg.svg
+    Urheber: Katepanomegas
+    Lizenz: CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen LVA.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Latvia.svg
+    Urheber: The original uploader was Zscout370 at English Wikipedia.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen MEX.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Mexico.svg
+    Urheber: Omar Alejandro Covarrubias Neri based on the arms by Francisco Eppens Helguera (1968) and Juan Manuel Gabino Villascán.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen MLT.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Malta.svg
+    Urheber: Tonyjeff, based on national symbol.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen NLD.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Royal_coat_of_arms_of_the_Netherlands.svg
+    Urheber: Sodacan
+    Lizenz: CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen NOR.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Norway.svg
+    Urheber: Emblazonment by Sverre Morken (1992), redrawn by Jonas Madsen Rogne (2023) on behalf of the Norwegian Government Design Programme.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen NZL.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_New_Zealand.svg
+    Urheber: Sodacan
+    Lizenz: CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen PAN.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Panama.svg
+    Urheber: Milenioscuro
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen PER.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Escudo_nacional_del_Per%C3%BA.svg
+    Urheber: This SVG coat of arms includes elements that have been taken or adapted from this coat of arms:
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen POL.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Herb_Polski.svg
+    Urheber: Zygmunt Kamiński / Andrzej Heidrich
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen PRT.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Portugal.svg
+    Urheber: Tonyjeff, based on national symbol
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen PRY.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Paraguay.svg
+    Urheber: Original: User:Ysangkok
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen ROU.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Romania.svg
+    Urheber: [1], [2], [3]
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen SLV.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_El_Salvador.svg
+    Urheber: See File history below for details.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen SVK.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Slovakia.svg
+    Urheber: Tlusťa
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen SVN.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Slovenia.svg
+    Urheber: Zscout370
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen SWE.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Lesser_coat_of_arms_of_Sweden.svg
+    Urheber: Ssolbergj
+    Lizenz: CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen URY.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Uruguay.svg
+    Urheber: Unknown (original 1829 emblem)User:Tatoute (SVG file)
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen USA.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Greater_coat_of_arms_of_the_United_States.svg
+    Urheber: Ssolbergj
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+  wappen VEN.svg
+    Quelle: https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Venezuela.svg
+    Urheber: Various, see File history below for details.
+    Lizenz: Public domain
+    Bearbeitung: umgezeichnet als einfarbige Prägung (Figuren gefüllt, Felder leer)
+
+Weitere Marken-Logos von Banken und Kartennetzen sind in dieser Fassung nicht enthalten.
