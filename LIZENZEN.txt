@@ -72,6 +72,8 @@ Rust-Bibliotheken (Name Version – Lizenz):
   serde_core v1.0.230 – MIT OR Apache-2.0
   serde_derive v1.0.230 (proc-macro) – MIT OR Apache-2.0
   serde_json v1.0.157 – MIT OR Apache-2.0
+  sha1 v0.10.7 – MIT OR Apache-2.0
+  sha2 v0.10.9 – MIT OR Apache-2.0
   sha2 v0.11.3 – MIT OR Apache-2.0
   simd-adler32 v0.3.10 – MIT
   slab v0.4.12 – MIT
