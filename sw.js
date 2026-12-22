@@ -3,8 +3,8 @@
 // sobald sie sich ändert; wer den Server beherrscht, tauscht sie mit aus. Die Prüfsummen unten fangen nur
 // halb hochgeladene oder beschädigte Dateien ab.
 "use strict";
-const VERSION = "6d707d64339933bd";
-const DATEIEN = [["index.html", "sha256-7JgmbAXN/tguBEMVi1kzXkjB+pvdRdTBcI0LtXyNSzU="], ["manifest.webmanifest", "sha256-YBXyRb6HfVD6CAkMR1j8Lp+Vljpi48NJQTK9FVQjjxI="], ["Cardfold%20Symbol%20192.png", "sha256-VRqbNtmDniNgJs6Sfi397IT6A0fzM38FG2K59widhwg="], ["Cardfold%20Symbol%20512.png", "sha256-W6whstFkLtIpKfJ/rrCXfqEFFeQ9lMHXbqMeaCI2fSM="], ["Cardfold%20Symbol%20maskierbar%20512.png", "sha256-Xr7soYk75Q7rvcpE4K/UVSI4fAQoO2pqQx2NerU1Xl0="], ["Cardfold%20Symbol%20Apple%20180.png", "sha256-nEymPsZk4F5aaNTS9o92F7APWNyRykqPuzJWh2QN3tM="]];   // [Pfad, SRI-Prüfsumme]
+const VERSION = "1a30b91d640780e1";
+const DATEIEN = [["index.html", "sha256-bH1/gaSADwsnTDs2TN32e4FiR0K3Cqum8K0spqfJdWk="], ["manifest.webmanifest", "sha256-YBXyRb6HfVD6CAkMR1j8Lp+Vljpi48NJQTK9FVQjjxI="], ["Cardfold%20Symbol%20192.png", "sha256-VRqbNtmDniNgJs6Sfi397IT6A0fzM38FG2K59widhwg="], ["Cardfold%20Symbol%20512.png", "sha256-W6whstFkLtIpKfJ/rrCXfqEFFeQ9lMHXbqMeaCI2fSM="], ["Cardfold%20Symbol%20maskierbar%20512.png", "sha256-Xr7soYk75Q7rvcpE4K/UVSI4fAQoO2pqQx2NerU1Xl0="], ["Cardfold%20Symbol%20Apple%20180.png", "sha256-nEymPsZk4F5aaNTS9o92F7APWNyRykqPuzJWh2QN3tM="]];   // [Pfad, SRI-Prüfsumme]
 const PREFIX = "cardfold-leser-";
 const CACHE = PREFIX + VERSION;
 
