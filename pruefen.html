@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-crgDPBTAxFrnq10pJQEqb04YOuZNDe8J+MIphvObsW0='; style-src 'sha256-r+wn3C/P70momSyyG38F4iV3WvLjTHZutA/nMeV/PYE='; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-w5zdKMoSqUgKkyg20eSdfD6NN+lM/Xd/nBli+Hty0y8='; style-src 'sha256-r+wn3C/P70momSyyG38F4iV3WvLjTHZutA/nMeV/PYE='; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cardfold Reader – Check</title>
@@ -143,7 +143,7 @@ const CardfoldPruefcode = (() => {
 })();
 if (typeof module !== "undefined") module.exports = CardfoldPruefcode;
 "use strict";
-const SOLL = {"verfahren": 1, "version": "0.2.0", "datei": "index.html", "sha256": "f787f742304b0320b354fcc8617e652e907663b3d688554fda5d0a33fe73315e", "code": [{"emoji": "🐱", "de": "Katze", "en": "cat", "es": "gato"}, {"emoji": "📱", "de": "Handy", "en": "phone", "es": "teléfono"}, {"emoji": "🚧", "de": "Absperrung", "en": "barrier", "es": "barrera"}, {"emoji": "🦆", "de": "Ente", "en": "duck", "es": "pato"}, {"emoji": "🍊", "de": "Orange", "en": "orange", "es": "naranja"}, {"emoji": "🍦", "de": "Eis", "en": "ice cream", "es": "helado"}]};   // von bauen.py aus der Prüfsummenliste eingesetzt, nie online nachgeladen
+const SOLL = {"verfahren": 1, "version": "0.2.0", "datei": "index.html", "sha256": "6893891ad90826a3c0dd7c67bdb270e325187b096de7dc818d266002ba9ecd6f", "code": [{"emoji": "👽", "de": "Außerirdischer", "en": "alien", "es": "extraterrestre"}, {"emoji": "🗼", "de": "Turm", "en": "tower", "es": "torre"}, {"emoji": "🦇", "de": "Fledermaus", "en": "bat", "es": "murciélago"}, {"emoji": "🏀", "de": "Basketball", "en": "basketball", "es": "baloncesto"}, {"emoji": "🔱", "de": "Dreizack", "en": "trident", "es": "tridente"}, {"emoji": "🥊", "de": "Boxhandschuh", "en": "boxing glove", "es": "guante de boxeo"}]};   // von bauen.py aus der Prüfsummenliste eingesetzt, nie online nachgeladen
 const TEXTE = {
   de: { titel: "Cardfold Reader prüfen", wozu: "Hier siehst du, ob deine heruntergeladene Datei die echte ist. Prüfe immer auf der Seite, von der du die Datei nicht hast: Datei von GitHub auf physikalis.de prüfen und umgekehrt.",
     soll: "Prüfcode der aktuellen Fassung", pruefen: "Deine Datei", waehlen: "Datei auswählen", ziehen: "oder hierher ziehen. Sie bleibt auf deinem Gerät, nichts wird übertragen.",
