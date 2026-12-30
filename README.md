@@ -25,11 +25,11 @@ remove it; then only the daily checks notice. Starting offline checks nothing.
 
 ### Check code
 
-For a quick check without GnuPG, compare six emojis. Code of `index.html`, version 0.2.0:
+For a quick check without GnuPG, compare six emojis. Code of `index.html`, version 0.3.0:
 
-| 👽 | 🗼 | 🦇 | 🏀 | 🔱 | 🥊 |
+| 🔧 | 🏺 | 🎬 | 📏 | 🚲 | ⛺ |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| alien | tower | bat | basketball | trident | boxing glove |
+| spanner | amphora | clapperboard | ruler | bicycle | tent |
 
 [Download `index.html`](https://github.com/physikalis/cardfold-reader/raw/main/index.html), then drop it on a
 [check page](https://physikalis.github.io/cardfold-reader/pruefen.html). The file stays on your device. Use the page of
@@ -47,11 +47,11 @@ den Server übernimmt, von dem du installierst, kann diese Prüfung entfernen un
 Nutzung auf eigene Gefahr. Sicherer sind fest installierte Programme (siehe oben). Die tägliche Prüfung ist ein
 Alarm, kein Schutz.
 
-**Prüfcode** von `index.html`, Fassung 0.2.0:
+**Prüfcode** von `index.html`, Fassung 0.3.0:
 
-| 👽 | 🗼 | 🦇 | 🏀 | 🔱 | 🥊 |
+| 🔧 | 🏺 | 🎬 | 📏 | 🚲 | ⛺ |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| Außerirdischer | Turm | Fledermaus | Basketball | Dreizack | Boxhandschuh |
+| Schraubenschlüssel | Amphore | Filmklappe | Lineal | Fahrrad | Zelt |
 
 `index.html` herunterladen und auf der [Prüfseite](https://physikalis.github.io/cardfold-reader/pruefen.html) ablegen,
 am besten auf der Seite, von der du die Datei **nicht** hast (GitHub oder physikalis.de). Der Code ergänzt Prüfsumme

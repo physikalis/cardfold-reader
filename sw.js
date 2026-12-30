@@ -14,11 +14,11 @@
 //  Ergebnis: "gleich" → übernehmen · "warten" (nicht erreichbar, anderer Stand) → nichts übernehmen, später erneut
 //            "anders" (gleicher Stand, aber Dateien oder Prüfsummen verschieden) → nichts übernehmen und warnen
 "use strict";
-const VERSION = "3232dc24e5a77356";
-const STAND = "2026-12-28T17:59:41Z";      // Bauzeit der Fassung (UTC); die App-Version bleibt über mehrere Fassungen gleich
+const VERSION = "f9c4fbf4155b0e9a";
+const STAND = "2026-12-30T04:27:19Z";      // Bauzeit der Fassung (UTC); die App-Version bleibt über mehrere Fassungen gleich
 const ORTE = ["https://physikalis.github.io/cardfold-reader/", "https://cardfold.physikalis.de/"];    // Adressen der beiden Kopien
 const DORT = ORTE.find(o => o !== new URL("./", location.href).href);    // die jeweils andere
-const DATEIEN = [["index.html", "sha256-aJOJGtkIJqPA3XxnvbJw4yUYewlt59yBjSZgArqezW8="], ["manifest.webmanifest", "sha256-YBXyRb6HfVD6CAkMR1j8Lp+Vljpi48NJQTK9FVQjjxI="], ["Cardfold%20Symbol%20192.png", "sha256-VRqbNtmDniNgJs6Sfi397IT6A0fzM38FG2K59widhwg="], ["Cardfold%20Symbol%20512.png", "sha256-W6whstFkLtIpKfJ/rrCXfqEFFeQ9lMHXbqMeaCI2fSM="], ["Cardfold%20Symbol%20maskierbar%20512.png", "sha256-Xr7soYk75Q7rvcpE4K/UVSI4fAQoO2pqQx2NerU1Xl0="], ["Cardfold%20Symbol%20Apple%20180.png", "sha256-nEymPsZk4F5aaNTS9o92F7APWNyRykqPuzJWh2QN3tM="]];    // [Pfad, SRI-Prüfsumme]
+const DATEIEN = [["index.html", "sha256-lz8NlfLfgpHGU19kLqIokKvCEuF56uqGs0vvU3xjBTY="], ["manifest.webmanifest", "sha256-YBXyRb6HfVD6CAkMR1j8Lp+Vljpi48NJQTK9FVQjjxI="], ["Cardfold%20Symbol%20192.png", "sha256-VRqbNtmDniNgJs6Sfi397IT6A0fzM38FG2K59widhwg="], ["Cardfold%20Symbol%20512.png", "sha256-W6whstFkLtIpKfJ/rrCXfqEFFeQ9lMHXbqMeaCI2fSM="], ["Cardfold%20Symbol%20maskierbar%20512.png", "sha256-Xr7soYk75Q7rvcpE4K/UVSI4fAQoO2pqQx2NerU1Xl0="], ["Cardfold%20Symbol%20Apple%20180.png", "sha256-nEymPsZk4F5aaNTS9o92F7APWNyRykqPuzJWh2QN3tM="]];    // [Pfad, SRI-Prüfsumme]
 const PREFIX = "cardfold-leser-";
 const CACHE = PREFIX + VERSION;
 // Leerer Speicher als Merker „warnen“. Eine Nachricht ginge verloren: Die Seite hört erst zu, wenn das wasm-Modul läuft.

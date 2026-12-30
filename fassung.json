@@ -1,18 +1,18 @@
 {
- "stand": "2026-12-28T17:59:41Z",
- "version": "0.2.0",
- "kennung": "3232dc24e5a77356",
+ "stand": "2026-12-30T04:27:19Z",
+ "version": "0.3.0",
+ "kennung": "f9c4fbf4155b0e9a",
  "dateien": {
-  "index.html": "6893891ad90826a3c0dd7c67bdb270e325187b096de7dc818d266002ba9ecd6f",
+  "index.html": "973f0d95f2df8291c6535f642ea22890abc212e179eaea86b34bef537c630536",
   "manifest.webmanifest": "6015f245be877d50fa08090c4758fc2e9f95963a62e3c3494132bd1554238f12",
   "Cardfold Symbol 192.png": "551a9b36d9839e236026ce927e2dfdec84fa0347f3337f051b62b9f7089d8708",
   "Cardfold Symbol 512.png": "5bac21b2d1642ed22929f27faeb0977ea10515e43d94c1d76ea31e6822367d23",
   "Cardfold Symbol maskierbar 512.png": "5ebeeca1893be50eebbdca44e0afd45522387c04283b6a6a431d8d7ab5355e5d",
   "Cardfold Symbol Apple 180.png": "9c4ca63ec664e05e5a68d4d2f68f7617b00f58dc91ca4a8fbb325687640dded3",
-  "sw.js": "bdebc7974dd084f8e6527a924d4135ad27c25f00286f98b5dafd08acdc18ea2f",
+  "sw.js": "5aee1c33d83840608fd16dafcf9f70789923c4743af7891ec043c592d868e3a6",
   "LIZENZEN.txt": "f57135c09554e669a521794fa819b64d14a6ae975c8196be55c4c3f966c58bac",
-  "pruefen.html": "24e2de5d6217ad95462a2d094ae1c730e74785336d0af89bde9d5ded91c9f5cd",
+  "pruefen.html": "986fdb08ab89c64d3a085101b9969b5be35b534713bb13e3991036315f41ddf0",
   "pruefcode.js": "1f304d1f9b1938bd9a1881369897967c738e44fec419f1ff29c78d97703aa5c4",
-  "pruefcode.json": "74fa49f53dc32c9f6e78685be6e33864f53ce52311a14f8c0c8cf4cee28b0558"
+  "pruefcode.json": "d7b4a2a2eb583a6d7de84a4664295eb77ca6a36322b6a86dad272ee193ffdff8"
  }
 }

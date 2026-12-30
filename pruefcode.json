@@ -1,44 +1,44 @@
 {
  "verfahren": 1,
- "version": "0.2.0",
+ "version": "0.3.0",
  "datei": "index.html",
- "sha256": "6893891ad90826a3c0dd7c67bdb270e325187b096de7dc818d266002ba9ecd6f",
+ "sha256": "973f0d95f2df8291c6535f642ea22890abc212e179eaea86b34bef537c630536",
  "code": [
   {
-   "emoji": "👽",
-   "de": "Außerirdischer",
-   "en": "alien",
-   "es": "extraterrestre"
+   "emoji": "🔧",
+   "de": "Schraubenschlüssel",
+   "en": "spanner",
+   "es": "llave inglesa"
   },
   {
-   "emoji": "🗼",
-   "de": "Turm",
-   "en": "tower",
-   "es": "torre"
+   "emoji": "🏺",
+   "de": "Amphore",
+   "en": "amphora",
+   "es": "ánfora"
   },
   {
-   "emoji": "🦇",
-   "de": "Fledermaus",
-   "en": "bat",
-   "es": "murciélago"
+   "emoji": "🎬",
+   "de": "Filmklappe",
+   "en": "clapperboard",
+   "es": "claqueta"
   },
   {
-   "emoji": "🏀",
-   "de": "Basketball",
-   "en": "basketball",
-   "es": "baloncesto"
+   "emoji": "📏",
+   "de": "Lineal",
+   "en": "ruler",
+   "es": "regla"
   },
   {
-   "emoji": "🔱",
-   "de": "Dreizack",
-   "en": "trident",
-   "es": "tridente"
+   "emoji": "🚲",
+   "de": "Fahrrad",
+   "en": "bicycle",
+   "es": "bicicleta"
   },
   {
-   "emoji": "🥊",
-   "de": "Boxhandschuh",
-   "en": "boxing glove",
-   "es": "guante de boxeo"
+   "emoji": "⛺",
+   "de": "Zelt",
+   "en": "tent",
+   "es": "carpa"
   }
  ]
 }

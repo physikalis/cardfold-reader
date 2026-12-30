@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-w5zdKMoSqUgKkyg20eSdfD6NN+lM/Xd/nBli+Hty0y8='; style-src 'sha256-r+wn3C/P70momSyyG38F4iV3WvLjTHZutA/nMeV/PYE='; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-h5v+oOoORplqrVntakc8qCH/m7bEPXhT8epUFQ4weHU='; style-src 'sha256-r+wn3C/P70momSyyG38F4iV3WvLjTHZutA/nMeV/PYE='; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cardfold Reader – Check</title>
@@ -36,7 +36,7 @@ small, .leise { color: var(--leise); } code { overflow-wrap: anywhere; font-size
 <p data-t="wozu"></p>
 <h2 data-t="soll"></h2>
 <ul class="code" id="sollcode"></ul>
-<p class="leise">Cardfold 0.2.0 · SHA-256 <code id="sollsumme"></code></p>
+<p class="leise">Cardfold 0.3.0 · SHA-256 <code id="sollsumme"></code></p>
 <h2 data-t="pruefen"></h2>
 <label id="feld"><input type="file" id="datei"><b data-t="waehlen"></b><br><span data-t="ziehen"></span></label>
 <div id="ergebnis" aria-live="polite"></div>
@@ -143,7 +143,7 @@ const CardfoldPruefcode = (() => {
 })();
 if (typeof module !== "undefined") module.exports = CardfoldPruefcode;
 "use strict";
-const SOLL = {"verfahren": 1, "version": "0.2.0", "datei": "index.html", "sha256": "6893891ad90826a3c0dd7c67bdb270e325187b096de7dc818d266002ba9ecd6f", "code": [{"emoji": "👽", "de": "Außerirdischer", "en": "alien", "es": "extraterrestre"}, {"emoji": "🗼", "de": "Turm", "en": "tower", "es": "torre"}, {"emoji": "🦇", "de": "Fledermaus", "en": "bat", "es": "murciélago"}, {"emoji": "🏀", "de": "Basketball", "en": "basketball", "es": "baloncesto"}, {"emoji": "🔱", "de": "Dreizack", "en": "trident", "es": "tridente"}, {"emoji": "🥊", "de": "Boxhandschuh", "en": "boxing glove", "es": "guante de boxeo"}]};   // von bauen.py aus der Prüfsummenliste eingesetzt, nie online nachgeladen
+const SOLL = {"verfahren": 1, "version": "0.3.0", "datei": "index.html", "sha256": "973f0d95f2df8291c6535f642ea22890abc212e179eaea86b34bef537c630536", "code": [{"emoji": "🔧", "de": "Schraubenschlüssel", "en": "spanner", "es": "llave inglesa"}, {"emoji": "🏺", "de": "Amphore", "en": "amphora", "es": "ánfora"}, {"emoji": "🎬", "de": "Filmklappe", "en": "clapperboard", "es": "claqueta"}, {"emoji": "📏", "de": "Lineal", "en": "ruler", "es": "regla"}, {"emoji": "🚲", "de": "Fahrrad", "en": "bicycle", "es": "bicicleta"}, {"emoji": "⛺", "de": "Zelt", "en": "tent", "es": "carpa"}]};   // von bauen.py aus der Prüfsummenliste eingesetzt, nie online nachgeladen
 const TEXTE = {
   de: { titel: "Cardfold Reader prüfen", wozu: "Hier siehst du, ob deine heruntergeladene Datei die echte ist. Prüfe immer auf der Seite, von der du die Datei nicht hast: Datei von GitHub auf physikalis.de prüfen und umgekehrt.",
     soll: "Prüfcode der aktuellen Fassung", pruefen: "Deine Datei", waehlen: "Datei auswählen", ziehen: "oder hierher ziehen. Sie bleibt auf deinem Gerät, nichts wird übertragen.",
